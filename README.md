@@ -18,7 +18,7 @@ Most of our programs work **fully offline**, need **no account**, show **no adve
 | [Kartavirya](#kartavirya--reminder-companion) | Quick reminders and notes from the system tray | Windows | [GitHub](https://github.com/dsvakola/Kartavirya) |
 | [Mouse without borders](#mouse-without-borders) | One mouse and keyboard for up to three PCs | Windows | [GitHub](https://github.com/dsvakola/Mouse-without-borders) |
 | [Observer](#observer--classroom-monitoring--testing) | Computer-lab monitoring and testing | Windows | [Faculty](https://apps.microsoft.com/detail/9nb0c23c6sbk) • [Student](https://apps.microsoft.com/detail/9nnj78gzvpbx) • [GitHub](https://github.com/dsvakola/observer) |
-| [PLC & SCADA Simulator](#plc--scada-simulator) | PLC programming, training panel and SCADA | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9plgfxw1wbpf) • [GitHub](https://github.com/dsvakola/PLC-Simulator) |
+| [PLC & SCADA Simulator](#plc--scada-simulator) | PLC programming (FBD and ladder), training panel and SCADA | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9plgfxw1wbpf) • [GitHub](https://github.com/dsvakola/PLC-Simulator) |
 | [Relax — Your data is safe!](#relax--your-data-is-safe) | Offline backup and folder synchronisation | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9n4bplf2td95) • [GitHub](https://github.com/dsvakola/Relax) |
 | [Reliable Download Manager](#reliable-download-manager) | Fast, resumable download manager | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nqx7f6zjt1w) • [GitHub](https://github.com/dsvakola/reliable-download-manager) |
 | [Saraswati](#saraswati--scientific-calculator) | Advanced scientific calculator | Windows | [GitHub](https://github.com/dsvakola/saraswati-calculator) |
@@ -159,16 +159,17 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 **Repository:** [github.com/dsvakola/PLC-Simulator](https://github.com/dsvakola/PLC-Simulator)  
 **Microsoft Store:** [PLC & SCADA Simulator](https://apps.microsoft.com/detail/9plgfxw1wbpf) (free, Education, 6 MB)  
-**Version:** `0.1.2` • **Platform:** Windows 10 & 11 (64-bit)  
+**Version:** `0.3.0` ([`version-0.3.0` branch](https://github.com/dsvakola/PLC-Simulator/tree/version-0.3.0)) • **Platform:** Windows 10 & 11 (64-bit)  
 **Technology:** Tauri v2, Rust, TypeScript  
 **Privacy:** [Privacy Policy](https://github.com/dsvakola/PLC-Simulator/blob/main/privacy-policy.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/PLC-Simulator/blob/main/LICENSE)
 
 **PLC & SCADA Simulator** is a complete PLC training kit on the PC, for students, teachers and hobbyists, with no hardware needed. Draw the PLC program as a function block diagram, wire push buttons, sensors, lamps and motors to a realistic PLC training panel, build an operator (SCADA) screen, and press **F3**: the PLC runs the program scan by scan in real time. Every wire shows its signal, red for 1 and blue for 0.
 
 - **Program:** inputs, outputs, markers, logic gates, on-delay, off-delay, weekly and yearly timers, and analogue blocks; wires find their own right-angle path, and outputs can be wired back for latches.
+- **Two program families (new in 0.3.0):** LOGO-style function block diagrams, or Allen-Bradley-style ladder rungs with tags and file-based addresses (I:0/0, O:0/1, B3:0/0, T4:0, C5:0, N7:0), run on our own VSA LX-8/4 PLC. Allen-Bradley is a trademark of its owner; this software is not connected with or endorsed by it.
 - **Control panel:** the academy's PLC training panel plus push buttons, limit switches, PNP and 2-wire sensors, a 0–10 V potentiometer, a PT100, lamps, buzzer, hooter, 24 V motor and contactor. A missing wire means no signal, and a short circuit trips the supply like a fuse.
 - **SCADA screen:** buttons, lamps, displays, bar graphs, tanks, motors, valves and conveyors linked to PLC points, also shown live in any web browser on the network.
-- **Learning:** ready examples for every instruction, SCADA examples (motor start/stop, tank level, temperature control), a simulated clock, and a built-in User Guide.
+- **Learning:** ready examples for every instruction, SCADA examples (motor start/stop, tank level, temperature control) including ladder SCADA examples, a simulated clock, a status bar, and a built-in User Guide.
 
 | Program with live signals | Control panel wiring |
 |:---:|:---:|
