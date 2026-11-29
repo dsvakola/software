@@ -159,7 +159,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 **Repository:** [github.com/dsvakola/PLC-Simulator](https://github.com/dsvakola/PLC-Simulator)  
 **Microsoft Store:** [PLC & SCADA Simulator](https://apps.microsoft.com/detail/9plgfxw1wbpf) (free, Education, 6 MB)  
-**Version:** `0.3.0` ([`version-0.3.0` branch](https://github.com/dsvakola/PLC-Simulator/tree/version-0.3.0)) • **Platform:** Windows 10 & 11 (64-bit)  
+**Version:** `0.3.2` ([`version-0.3.0` branch](https://github.com/dsvakola/PLC-Simulator/tree/version-0.3.0)) • **Platform:** Windows 10 & 11 (64-bit)  
 **Technology:** Tauri v2, Rust, TypeScript  
 **Privacy:** [Privacy Policy](https://github.com/dsvakola/PLC-Simulator/blob/main/privacy-policy.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/PLC-Simulator/blob/main/LICENSE)
 
@@ -169,7 +169,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 - **Two program families (new in 0.3.0):** LOGO-style function block diagrams, or Allen-Bradley-style ladder rungs with tags and file-based addresses (I:0/0, O:0/1, B3:0/0, T4:0, C5:0, N7:0), run on our own VSA LX-8/4 PLC. Allen-Bradley is a trademark of its owner; this software is not connected with or endorsed by it.
 - **Control panel:** the academy's PLC training panel plus push buttons, limit switches, PNP and 2-wire sensors, a 0–10 V potentiometer, a PT100, lamps, buzzer, hooter, 24 V motor and contactor. A missing wire means no signal, and a short circuit trips the supply like a fuse.
 - **SCADA screen:** buttons, lamps, displays, bar graphs, tanks, motors, valves and conveyors linked to PLC points, also shown live in any web browser on the network.
-- **Learning:** ready examples for every instruction, SCADA examples (motor start/stop, tank level, temperature control) including ladder SCADA examples, a simulated clock, a status bar, and a built-in User Guide.
+- **Learning:** ready examples for every instruction, SCADA examples (motor start/stop, tank level, temperature control) including ladder SCADA examples, an Examples menu sorted by PLC type, a simulated clock, a status bar, and a built-in User Guide. Panes fit neatly at any display scaling.
 
 | Program with live signals | Control panel wiring |
 |:---:|:---:|
