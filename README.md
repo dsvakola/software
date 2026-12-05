@@ -277,7 +277,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 **Repository:** [github.com/dsvakola/VSA-Morse-Code-Trainer](https://github.com/dsvakola/VSA-Morse-Code-Trainer)  
 **Microsoft Store:** [VSA Morse Code Trainer](https://apps.microsoft.com/detail/9nbp8jk9jp5m) (free, Education, 4 MB)  
-**Version:** `0.7.2` • **Platform:** Windows 10 & 11 (64-bit)  
+**Version:** `0.7.8` • **Platform:** Windows 10 & 11 (64-bit)  
 **Technology:** Tauri v2, Rust, TypeScript  
 **Privacy:** [Privacy Policy](https://github.com/dsvakola/VSA-Morse-Code-Trainer/blob/main/privacy-policy.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/VSA-Morse-Code-Trainer/blob/main/LICENSE)
 
@@ -286,7 +286,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 **VSA Morse Code Trainer** teaches Morse code (CW) completely, not just as a translator. A student can start with zero knowledge and finish able to copy Morse by ear and send it cleanly with a key, and a teacher can follow a whole class offline. It was written by a licensed radio amateur as a gift to the ham community, with the look of an old telegraph office.
 
 - **Learn:** an ITU-R M.1677 reference library with audio previews, and a ten-chapter fundamentals course with quizzes.
-- **Practise:** a Koch-method ear trainer, straight-key and iambic-paddle sending practice with timing analysis, and listening drills including simulated radio contacts.
+- **Practise:** a Koch-method ear trainer with Replay (Alt+R) and shortcuts that work anywhere on the page, straight-key and iambic-paddle sending practice with timing analysis, and listening drills including simulated radio contacts.
 - **Prove it:** quizzes at every level and a printable completion certificate.
 - **Tools:** text-to-Morse translator with WAV download, a WAV audio decoder, a binary translator, and a teacher's desk with class roster and practice sheets.
 
