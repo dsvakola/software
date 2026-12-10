@@ -13,6 +13,7 @@ Most of our programs work **fully offline**, need **no account**, show **no adve
 | Software | What it does | Platform | Get it |
 |---|---|---|---|
 | [9-zip Archiver](#9-zip-archiver) | Archive manager with the self-healing `.9z` format | Windows, Linux | [Microsoft Store](https://apps.microsoft.com/detail/9n7vcjrqjq3w) • [GitHub](https://github.com/dsvakola/9-zip) |
+| [Arduino Repair Tool](#arduino-repair-tool) | Diagnose and repair Arduino boards, burn bootloaders | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N4496WQX1N1) • [GitHub](https://github.com/dsvakola/Arduino-Repair-Tool) |
 | [Eazy PDF Creator](#eazy-pdf-creator) | Lossless PDF creator, viewer and editor | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Creator) |
 | [Edita](#edita) | Text and code editor | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nx9lhr4bt68) • [GitHub](https://github.com/dsvakola/edita) |
 | [Kartavirya](#kartavirya--reminder-companion) | Quick reminders and notes from the system tray | Windows | [GitHub](https://github.com/dsvakola/Kartavirya) |
@@ -55,6 +56,32 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 | Opening a .9z archive | Archive properties and VSA Integrity Seal |
 |:---:|:---:|
 | ![Opening a .9z archive](assets/9-zip/3-open-9z-archive.png) | ![Archive properties](assets/9-zip/4-archive-properties.png) |
+
+---
+
+## Arduino Repair Tool
+
+<p><a href="https://apps.microsoft.com/detail/9N4496WQX1N1"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get Arduino Repair Tool from Microsoft"/></a></p>
+
+**Repository:** [github.com/dsvakola/Arduino-Repair-Tool](https://github.com/dsvakola/Arduino-Repair-Tool)  
+**Microsoft Store:** [Arduino Repair Tool](https://apps.microsoft.com/detail/9N4496WQX1N1) (free, Education, 8.6 MB)  
+**Version:** `0.2.1` • **Platform:** Windows 10 & 11 (64-bit)  
+**Technology:** Tauri v2, Rust, TypeScript  
+**Privacy:** [Privacy Policy](https://github.com/dsvakola/Arduino-Repair-Tool/blob/main/privacy-policy.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/Arduino-Repair-Tool/blob/main/LICENSE)
+
+**Arduino Repair Tool** finds out why an Arduino board does not work and repairs it when the bootloader is missing. It is made for students, teachers and electronics labs.
+
+- **Diagnose:** one click tells a charge-only cable, a missing driver, a busy port, a missing bootloader and a healthy board apart, with step-by-step advice.
+- **Repair:** a guided ISP repair turns a healthy Uno R3 into a programmer and burns a fresh bootloader into a faulty Uno R3, Uno SMD, Nano or Mega 2560, with colour-coded wiring diagrams, a connection test and a chip backup first.
+- **Prove it:** a fast Blink test shows that a new program was written.
+- **Code editor:** write, verify and upload your own sketches with the Arduino IDE or arduino-cli already installed.
+- **Help:** a built-in Help window with every wiring diagram and its wire table.
+
+| Diagnose a board | Wiring diagram in the Help |
+|:---:|:---:|
+| ![Arduino Repair Tool main window](assets/arduino-repair-tool/1-diagnose.png) | ![Uno R3 wiring diagram](assets/arduino-repair-tool/2-wiring-diagram.png) |
+
+*Arduino is a registered trademark of its respective owner. Arduino Repair Tool is independent software and is not affiliated with, sponsored or endorsed by Arduino.*
 
 ---
 
