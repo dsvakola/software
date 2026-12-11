@@ -170,7 +170,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 - **Watching and control:** live pictures of every student screen, a big low-delay live view, remote mouse and keyboard control, and showing the teacher's screen to the class.
 - **Classroom tools:** lock screens, send messages, send and collect files, Help calls, stars, groups, seating plans, and "My class" for labs with two or more teachers.
 - **Power:** restart, shut down and switch on student PCs (Wake-on-LAN).
-- **Tests:** question banks by subject, chapter and level, eight kinds of questions, import from Excel or CSV, timed tests, marking and records.
+- **Tests:** question banks by subject, topic and level, eight kinds of questions, import from Excel or CSV, test papers made straight from a bank, timed tests, marking, records, and backup and restore.
 
 | Main window | Big live view |
 |:---:|:---:|
