@@ -15,7 +15,7 @@ Most of our programs work **fully offline**, need **no account**, show **no adve
 | [9-zip Archiver](#9-zip-archiver) | Archive manager with the self-healing `.9z` format | Windows, Linux | [Microsoft Store](https://apps.microsoft.com/detail/9n7vcjrqjq3w) • [GitHub](https://github.com/dsvakola/9-zip) |
 | [Arduino Repair Tool](#arduino-repair-tool) | Diagnose and repair Arduino boards, burn bootloaders | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N4496WQX1N1) • [GitHub](https://github.com/dsvakola/Arduino-Repair-Tool) |
 | [Claude Migration Utility](#claude-migration-utility) | Move a complete Claude set-up to a new PC | Windows | [GitHub](https://github.com/dsvakola/claude-migration-utility) |
-| [Eazy PDF Creator](#eazy-pdf-creator) | Lossless PDF creator, viewer and editor | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Creator) |
+| [Eazy PDF Editor](#eazy-pdf-editor) | PDF editor, viewer and lossless creator | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Creator) |
 | [Edita](#edita) | Text and code editor | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nx9lhr4bt68) • [GitHub](https://github.com/dsvakola/edita) |
 | [Kartavirya](#kartavirya--reminder-companion) | Quick reminders and notes from the system tray | Windows | [GitHub](https://github.com/dsvakola/Kartavirya) |
 | [Memory Notes](#memory-notes-coming-soon) *(coming soon)* | Simple desktop sticky notes | Windows | [GitHub](https://github.com/dsvakola/Memory-Notes) |
@@ -106,17 +106,20 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 ---
 
-## Eazy PDF Creator
+## Eazy PDF Editor
 
 **Repository:** [github.com/dsvakola/Eazy-PDF-Creator](https://github.com/dsvakola/Eazy-PDF-Creator)  
-**Version:** `1.4.0` • **Platform:** Windows 10 & 11 (installer and portable EXE)  
+**Version:** `2.1.0` • **Platform:** Windows 10 & 11 (installer and portable EXE)  
 **Privacy:** [Privacy Policy](https://github.com/dsvakola/Eazy-PDF-Creator/blob/main/PRIVACY-POLICY.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/Eazy-PDF-Creator/blob/main/LICENSE.txt)
 
-**Eazy PDF Creator** is a fast, modern and 100% lossless PDF creator, viewer and editor.
+**Eazy PDF Editor** (formerly Eazy PDF Creator) is a fast, modern and 100% lossless PDF editor, viewer and creator.
 
+- **Edit and annotate:** text boxes (font, size, bold, italic, colour, whiteout fill), freehand pen and marker, whiteout and redaction boxes, shapes (rectangle, ellipse, line, arrow), stamps, pictures, highlight, underline, strikethrough and sticky notes, all with full Undo and Redo.
+- **Fill and sign:** reusable signatures (draw, type or picture) kept on your PC, and filling of interactive PDF forms.
+- **Page organiser:** drag pages into order, rotate, duplicate, insert blank pages, insert pages from other PDFs, extract and split, crop, add watermarks, headers, footers and page numbers, edit document details, and export pages as PNG or JPG.
 - **Lossless creation and merging:** existing PDF pages, fonts and vector graphics are copied as they are; JPG images are embedded without re-compression and PNG images losslessly. Drag in many PDFs and images (JPG, PNG, WebP, BMP, GIF), choose page ranges such as `1-5, 8, 10-end`, and rotate pages.
 - **Protection:** a password for opening, and locks for printing, copying and modifying.
-- **Viewer and editor:** tabs, thumbnails, outline, notes panel, text search with highlighting, highlighter, underline, sticky notes, presentation mode (F5), and Light, Dark and Sepia reading themes.
+- **Reading:** tabs, thumbnails, outline, a notes and edits panel, text search with highlighting, continuous, single-page and two-page views, Auto-Scroll, Read Out Loud, presentation mode (F5), and Light, Dark and Sepia themes.
 - **Offline and private:** no telemetry, no analytics and no uploads.
 
 ---
