@@ -15,7 +15,7 @@ Most of our programs work **fully offline**, need **no account**, show **no adve
 | [9-zip Archiver](#9-zip-archiver) | Archive manager with the self-healing `.9z` format | Windows, Linux | [Microsoft Store](https://apps.microsoft.com/detail/9n7vcjrqjq3w) • [GitHub](https://github.com/dsvakola/9-zip) |
 | [Arduino Repair Tool](#arduino-repair-tool) | Diagnose and repair Arduino boards, burn bootloaders | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N4496WQX1N1) • [GitHub](https://github.com/dsvakola/Arduino-Repair-Tool) |
 | [Claude Migration Utility](#claude-migration-utility) | Move a complete Claude set-up to a new PC | Windows | [GitHub](https://github.com/dsvakola/claude-migration-utility) |
-| [Eazy PDF Editor](#eazy-pdf-editor) | PDF editor, viewer and lossless creator | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Creator) |
+| [Eazy PDF Editor](#eazy-pdf-editor) | PDF editor, viewer and lossless creator | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Editor) |
 | [Edita](#edita) | Text and code editor | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nx9lhr4bt68) • [GitHub](https://github.com/dsvakola/edita) |
 | [Kartavirya](#kartavirya--reminder-companion) | Quick reminders and notes from the system tray | Windows | [GitHub](https://github.com/dsvakola/Kartavirya) |
 | [Memory Notes](#memory-notes-coming-soon) *(coming soon)* | Simple desktop sticky notes | Windows | [GitHub](https://github.com/dsvakola/Memory-Notes) |
@@ -108,9 +108,9 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 ## Eazy PDF Editor
 
-**Repository:** [github.com/dsvakola/Eazy-PDF-Creator](https://github.com/dsvakola/Eazy-PDF-Creator)  
+**Repository:** [github.com/dsvakola/Eazy-PDF-Editor](https://github.com/dsvakola/Eazy-PDF-Editor)  
 **Version:** `2.1.0` • **Platform:** Windows 10 & 11 (installer and portable EXE)  
-**Privacy:** [Privacy Policy](https://github.com/dsvakola/Eazy-PDF-Creator/blob/main/PRIVACY-POLICY.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/Eazy-PDF-Creator/blob/main/LICENSE.txt)
+**Privacy:** [Privacy Policy](https://github.com/dsvakola/Eazy-PDF-Editor/blob/main/PRIVACY-POLICY.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/Eazy-PDF-Editor/blob/main/LICENSE.txt)
 
 **Eazy PDF Editor** (formerly Eazy PDF Creator) is a fast, modern and 100% lossless PDF editor, viewer and creator.
 
