@@ -14,9 +14,11 @@ Most of our programs work **fully offline**, need **no account**, show **no adve
 |---|---|---|---|
 | [9-zip Archiver](#9-zip-archiver) | Archive manager with the self-healing `.9z` format | Windows, Linux | [Microsoft Store](https://apps.microsoft.com/detail/9n7vcjrqjq3w) • [GitHub](https://github.com/dsvakola/9-zip) |
 | [Arduino Repair Tool](#arduino-repair-tool) | Diagnose and repair Arduino boards, burn bootloaders | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N4496WQX1N1) • [GitHub](https://github.com/dsvakola/Arduino-Repair-Tool) |
+| [Claude Migration Utility](#claude-migration-utility) | Move a complete Claude set-up to a new PC | Windows | [GitHub](https://github.com/dsvakola/claude-migration-utility) |
 | [Eazy PDF Creator](#eazy-pdf-creator) | Lossless PDF creator, viewer and editor | Windows | [GitHub](https://github.com/dsvakola/Eazy-PDF-Creator) |
 | [Edita](#edita) | Text and code editor | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nx9lhr4bt68) • [GitHub](https://github.com/dsvakola/edita) |
 | [Kartavirya](#kartavirya--reminder-companion) | Quick reminders and notes from the system tray | Windows | [GitHub](https://github.com/dsvakola/Kartavirya) |
+| [Memory Notes](#memory-notes-coming-soon) *(coming soon)* | Simple desktop sticky notes | Windows | [GitHub](https://github.com/dsvakola/Memory-Notes) |
 | [Mouse without borders](#mouse-without-borders) | One mouse and keyboard for up to three PCs | Windows | [GitHub](https://github.com/dsvakola/Mouse-without-borders) |
 | [Observer](#observer--classroom-monitoring--testing) | Computer-lab monitoring and testing | Windows | [Faculty](https://apps.microsoft.com/detail/9nb0c23c6sbk) • [Student](https://apps.microsoft.com/detail/9nnj78gzvpbx) • [GitHub](https://github.com/dsvakola/observer) |
 | [PLC & SCADA Simulator](#plc--scada-simulator) | PLC programming (FBD and ladder), training panel and SCADA | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9plgfxw1wbpf) • [GitHub](https://github.com/dsvakola/PLC-Simulator) |
@@ -85,6 +87,25 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 ---
 
+## Claude Migration Utility
+
+**Repository:** [github.com/dsvakola/claude-migration-utility](https://github.com/dsvakola/claude-migration-utility)  
+**Version:** `0.4.2` • **Platform:** Windows 10 & 11 (installer and portable EXE)  
+**Technology:** Tauri v2, Rust, TypeScript  
+**Privacy:** [Privacy Policy](https://github.com/dsvakola/claude-migration-utility/blob/main/privacy-policy.md) • **Licence:** [GNU GPL v3.0](https://github.com/dsvakola/claude-migration-utility/blob/main/LICENSE)
+
+**Claude Migration Utility** backs up the complete Claude environment of one PC into a single `.vsab` file and restores it on a clean Windows 10 or 11 PC, so that Claude Desktop, Claude Code, your projects, skills, standing instructions and settings work exactly as before.
+
+- **Scan:** finds the Claude Code user folder, global state, Claude Desktop configuration and extensions, and project folders on every local drive (copies and old backups are listed but left unticked).
+- **Backup:** everything in one verified file. Sign-in tokens and API keys are left out by default.
+- **Restore:** map the old user folder and drives to the new PC, and paths inside settings and project history are updated. The backup is checked completely before anything is written.
+- **Missing programs:** install Claude Desktop, Claude Code, Node.js, Git and other tools with one click through winget.
+- **Undo:** every file that is replaced is kept in a restore record first, so **Undo this restore** puts everything back.
+
+*"Claude" is a trademark of Anthropic, PBC. Claude Migration Utility is an independent tool by Vidyasagar Academy and is not affiliated with or endorsed by Anthropic.*
+
+---
+
 ## Eazy PDF Creator
 
 **Repository:** [github.com/dsvakola/Eazy-PDF-Creator](https://github.com/dsvakola/Eazy-PDF-Creator)  
@@ -139,6 +160,14 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 ---
 
+## Memory Notes *(coming soon)*
+
+**Repository:** [github.com/dsvakola/Memory-Notes](https://github.com/dsvakola/Memory-Notes)
+
+Simple desktop sticky notes for Windows PCs. *Details of Memory Notes will be published here soon.*
+
+---
+
 ## Mouse without borders
 
 **Repository:** [github.com/dsvakola/Mouse-without-borders](https://github.com/dsvakola/Mouse-without-borders)  
@@ -161,6 +190,7 @@ It also introduces **`.9z`**, an archive format that brings three features toget
 
 **Repository:** [github.com/dsvakola/observer](https://github.com/dsvakola/observer)  
 **Microsoft Store:** [Observer Faculty](https://apps.microsoft.com/detail/9nb0c23c6sbk) (teacher PC, Education, 9.3 MB) • [Observer Student](https://apps.microsoft.com/detail/9nnj78gzvpbx) (student PCs, free, 7.2 MB)  
+**Version:** `0.7.5`  
 **Price:** Observer Faculty is free to download with a **one-week free trial**, then a yearly subscription bought inside the app. Observer Student is free.  
 **Platform:** Windows 10 & 11 (64-bit) • **Technology:** Tauri v2, Rust  
 **Privacy:** [Privacy Policy](https://github.com/dsvakola/observer/blob/main/PRIVACY.md) • **Licence:** Proprietary, all rights reserved ([LICENSE](https://github.com/dsvakola/observer/blob/main/LICENSE))
